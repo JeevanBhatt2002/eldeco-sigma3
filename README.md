@@ -1,22 +1,19 @@
-# Eldeco Sigma 3 — GitHub Pages website
+# Eldeco Sigma 3 — independent project research website
 
-An independent, research-led information site for Eldeco Sigma 3 and the proposed group-housing development associated in public records with Plot 151, Sector Sigma III, Greater Noida.
+A responsive GitHub Pages website providing independent, source-led information about the proposed group-housing development associated in public records with Plot 151, Sector Sigma III, Greater Noida.
 
-## Contents
-- `index.html` — responsive landing page
-- `blog/` — supporting project-status research article
-- `assets/` — CSS, JavaScript, favicon and AI-generated conceptual WebP visuals
-- `robots.txt` and `sitemap.xml` — crawl configuration (update URLs to your final Pages URL before launch)
-- `SEO-LAUNCH-PLAN.md` — keyword map, content roadmap and Search Console checklist
-- `configure-site-url.py` — generates canonical URLs, sitemap and robots.txt for the final site URL
+## Site files
+- index.html — research homepage
+- blog/eldeco-sigma-3-status.html — original project-status explainer
+- assets/css/styles.css and assets/js/site.js — responsive styles and navigation / form-preview behaviour
+- assets/images/ — original conceptual SVG illustrations
+- robots.txt and sitemap.xml — crawl configuration
+- SEO-LAUNCH-PLAN.md — keyword mapping, editorial rules and launch checklist
 
-## GitHub Pages
-1. In Settings → Pages, select Deploy from a branch.
-2. Select `main` and `/ (root)`.
-3. Before submitting the sitemap, run `python configure-site-url.py https://JeevanBhatt2002.github.io/eldeco-sigma3/` and commit the generated changes.
+## Enable GitHub Pages
+Open Settings → Pages → Deploy from a branch → select main and /(root) → Save. Intended URL: https://jeevanbhatt2002.github.io/eldeco-sigma3/.
 
-## Enquiry form
-The static form is in preview mode until a public HTTPS form endpoint is configured in `assets/js/site.js`. Do not expose private API keys in this public repository.
+## Important accuracy notice
+This is an independent information website, not an official Eldeco website or sales offer. Public filing indexes are secondary discovery tools. A planning / environmental appraisal entry does not equal final environmental clearance, sanctioned building plan, UP RERA registration or booking permission. Verify current records on PARIVESH, UP RERA and relevant authority portals. The architectural and neighbourhood SVGs are conceptual illustrations, not actual project photographs, approved renders, site plans or a promise of amenities.
 
-## Accuracy and imagery
-This is an independent information resource, not an official Eldeco website or sales offer. Planning/environment applications do not prove launch, building sanction, UP RERA registration or booking authorisation. Verify current facts with official records. All generated architectural imagery is conceptual and is not actual site photography, an official render, an approved plan or a promise of amenities. Do not publish unverified pricing, inventory, approvals, possession dates or testimonials.
+The enquiry form is preview-only until a secure form receiver / CRM endpoint is connected. Do not collect visitor details until it is configured and tested.
