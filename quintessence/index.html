@@ -14,6 +14,80 @@
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{--ink:#20251f;--muted:#697168;--gold:#a77b3d;--paper:#f5f1e9;--green:#263a30;--line:#e4ddcf}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.65}a{color:inherit}.wrap{width:min(1160px,calc(100% - 44px));margin:auto}.top{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{text-decoration:none;font:800 15px Manrope;letter-spacing:.16em}.brand small{display:block;color:var(--muted);font:600 9px "DM Sans";letter-spacing:.2em}.nav{display:flex;gap:26px;align-items:center}.nav a{text-decoration:none;font-size:13px}.nav .cta{background:var(--green);color:white;padding:12px 18px}.hero{min-height:590px;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:40px;padding:60px 0}.eyebrow{color:var(--gold);font-size:10px;font-weight:700;letter-spacing:.2em;text-transform:uppercase}.hero h1{font:600 clamp(45px,6vw,76px)/1.05 Manrope;letter-spacing:-.055em;margin:18px 0}.hero h1 em{font-style:normal;color:var(--gold)}.hero p{color:var(--muted);max-width:510px}.hero img{width:100%;height:470px;object-fit:cover}.btn{display:inline-block;background:var(--green);color:white;text-decoration:none;padding:14px 20px;font-size:12px;font-weight:700;margin:12px 8px 0 0}.btn.alt{background:transparent;color:var(--ink);border:1px solid #a99a7c}.band{background:var(--green);color:white;padding:24px 0}.band .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.band b{font:700 13px Manrope}.band span{display:block;color:#d3d9d1;font-size:11px}section{padding:82px 0}.head{max-width:700px;margin-bottom:34px}.head h2{font:600 clamp(32px,4vw,48px)/1.15 Manrope;letter-spacing:-.04em;margin:10px 0}.head p{color:var(--muted)}.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.tile{margin:0;background:#fffdf8;border:1px solid var(--line);overflow:hidden;cursor:zoom-in;transition:transform .28s ease,box-shadow .28s ease}.tile:hover{transform:translateY(-5px);box-shadow:0 18px 38px #30271918}.tile img{display:block;width:100%;height:285px;object-fit:cover;transition:transform .55s ease}.tile:hover img{transform:scale(1.045)}.tile figcaption{padding:15px 18px;font:600 14px Manrope}.tile figcaption small{display:block;color:var(--muted);font:400 11px "DM Sans";margin-top:3px}.gallery-tools{display:flex;gap:9px;flex-wrap:wrap;margin:0 0 25px}.filter-btn{border:1px solid #cfc5b4;background:transparent;color:var(--ink);padding:10px 17px;font:600 11px "DM Sans";letter-spacing:.04em;cursor:pointer;transition:.2s}.filter-btn[aria-pressed=true],.filter-btn:hover{background:var(--green);border-color:var(--green);color:#fff}.tile[hidden]{display:none}.lightbox{position:fixed;inset:0;z-index:1000;background:#101510f2;display:none;align-items:center;justify-content:center;padding:30px}.lightbox.open{display:flex}.lightbox-inner{width:min(1100px,100%);position:relative;display:grid;grid-template-columns:52px minmax(0,1fr) 52px;align-items:center;gap:16px}.lightbox figure{margin:0;text-align:center}.lightbox img{max-width:100%;max-height:78vh;object-fit:contain}.lightbox figcaption{color:#fff;padding:13px;font:600 14px Manrope}.lightbox button{border:1px solid #ffffff55;background:#ffffff14;color:white;width:46px;height:46px;font-size:25px;cursor:pointer}.lightbox .close{position:absolute;right:0;top:-58px}.lightbox .count{color:#ddd;text-align:center;font-size:11px;letter-spacing:.12em;margin-top:4px}.info{background:#ebe5d9}.info-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}.info-grid img{width:100%;height:390px;object-fit:cover}.info p{color:var(--muted);font-size:14px}.panel{background:var(--green);color:white;padding:32px}.panel p{color:#d8ded7}.bottom{background:var(--green);color:white;text-align:center;padding:75px 0}.bottom h2{font:600 clamp(30px,4vw,46px) Manrope;margin:12px auto;max-width:720px}.bottom p{color:#d3d9d1}.bottom .btn{background:#d4b47a;color:#20251f}.foot{padding:25px 0;color:var(--muted);font-size:11px}.foot .wrap{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.foot a{color:var(--green)}@media(max-width:900px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:760px){.lightbox{padding:14px}.lightbox-inner{grid-template-columns:38px minmax(0,1fr) 38px;gap:6px}.lightbox-inner>button:not(.close){width:36px;height:40px}.lightbox img{max-height:70vh}.nav a:not(.cta){display:none}.hero{grid-template-columns:1fr;padding:48px 0}.hero img{height:300px}.gallery{grid-template-columns:1fr}.tile img{height:260px}.info-grid{grid-template-columns:1fr}.info-grid img{height:280px}section{padding:60px 0}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Responsive refinements: desktop, tablet and mobile */
+html,body{max-width:100%;overflow-x:hidden}
+img{max-width:100%}
+.wrap{width:min(1160px,calc(100% - 48px))}
+.top{gap:20px}
+.nav{flex-wrap:wrap}
+.hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.hero>div{min-width:0}
+.hero img{min-width:0;border-radius:2px}
+.gallery{grid-template-columns:repeat(3,minmax(0,1fr))}
+.tile img{height:clamp(220px,24vw,320px)}
+.info-grid>*{min-width:0}
+button,a{-webkit-tap-highlight-color:transparent}
+@media(max-width:1024px){
+ .wrap{width:min(100% - 40px,900px)}
+ .hero{min-height:0;gap:28px;padding:54px 0}
+ .hero img{height:390px}
+ .gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+ .tile img{height:clamp(220px,32vw,300px)}
+ section{padding:68px 0}
+}
+@media(max-width:700px){
+ .wrap{width:calc(100% - 32px)}
+ .top{height:auto;min-height:72px;padding:13px 0;align-items:center;gap:10px}
+ .brand{font-size:13px;letter-spacing:.12em;white-space:nowrap}
+ .brand small{font-size:8px}
+ .nav{gap:0}
+ .nav a:not(.cta){display:none}
+ .nav .cta{padding:10px 11px;font-size:10px;white-space:nowrap}
+ .hero{grid-template-columns:1fr;gap:24px;padding:42px 0 34px}
+ .hero h1{font-size:clamp(42px,11vw,62px);line-height:1.02;margin:14px 0}
+ .hero p{font-size:14px}
+ .hero img{height:auto;aspect-ratio:4/3;object-fit:cover;width:100%}
+ .btn{padding:13px 15px;font-size:11px}
+ .band{padding:20px 0}
+ .band .wrap{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+ section{padding:54px 0}
+ .head{margin-bottom:25px}
+ .head h2{font-size:clamp(30px,8vw,40px)}
+ .gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .tile img{height:auto;aspect-ratio:1/1;object-fit:cover}
+ .tile figcaption{padding:11px 12px;font-size:12px;line-height:1.35}
+ .tile figcaption small{font-size:10px}
+ .gallery-tools{gap:7px;margin-bottom:18px}
+ .filter-btn{padding:9px 12px;font-size:10px}
+ .info-grid{grid-template-columns:1fr;gap:22px}
+ .info-grid img{height:auto;aspect-ratio:16/10}
+ .panel{padding:23px}
+ .bottom{padding:55px 0}
+ .foot .wrap{display:grid;gap:8px}
+ .lightbox{padding:12px}
+ .lightbox-inner{grid-template-columns:34px minmax(0,1fr) 34px;gap:4px}
+ .lightbox-inner>button:not(.close){width:32px;height:38px;font-size:22px}
+ .lightbox .close{top:-46px;width:38px;height:38px}
+ .lightbox img{max-height:68vh}
+}
+@media(max-width:390px){
+ .wrap{width:calc(100% - 24px)}
+ .brand{font-size:11px}
+ .brand small{font-size:7px}
+ .nav .cta{font-size:9px;padding:9px 8px}
+ .gallery{grid-template-columns:1fr}
+ .tile img{aspect-ratio:4/3}
+ .hero .btn{display:block;text-align:center;margin-right:0}
+ .band .wrap{grid-template-columns:1fr 1fr}
+}
+@media(hover:none){
+ .tile:hover{transform:none;box-shadow:none}
+ .tile:hover img{transform:none}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}
+}
 </style></head>
 <body>
 <header class="wrap top"><a class="brand" href="#top">ELDECO<small>QUINTESSENCE · SIGMA 3</small></a><nav class="nav"><a href="#gallery">Gallery</a><a href="#location">Location</a><a class="cta" href="https://eldeco-sigma3.noidahomes.co.in/" target="_blank" rel="noopener">Main project website ↗</a></nav></header>
