@@ -17,13 +17,27 @@ Do not create thin pages for every keyword variation. Combine related search int
 - Date every material project update and link the source document.
 - AI / concept visuals must stay labelled illustrative; do not imply an approved design.
 
+## Current content architecture (24 Dec 2026)
+- Project overview: `/quintessence/`.
+- Location and connectivity: `/quintessence/location-connectivity.html`.
+- Registered project particulars: `/quintessence/project-specifications.html`.
+- Buyer guides: RERA/legal documents, total cost and site visit checklists.
+- AI crawler context: `/llms.txt`.
+- Ethical editorial outreach: `SEO-BACKLINK-OUTREACH.md`.
+
 ## Search Console launch checklist
 1. Enable GitHub Pages on main / root.
 2. Test the homepage, article, sitemap.xml and robots.txt on mobile and desktop.
-3. Verify ownership in Google Search Console using the HTML or DNS method provided by Google.
-4. Submit https://jeevanbhatt2002.github.io/eldeco-sigma3/sitemap.xml.
+3. Verify ownership in Google Search Console. The root homepage currently contains a Google site-verification meta tag; confirm that it matches the token shown for the correct URL-prefix property. If it does not, replace it with the exact token from Search Console and deploy.
+4. In Search Console, open Sitemaps and submit `https://jeevanbhatt2002.github.io/eldeco-sigma3/sitemap.xml`. Sitemap submission must be completed while signed in to the verified property.
 5. Inspect the homepage and article with URL Inspection; request indexing after checking canonical, robots and live HTTP status.
 6. Monitor indexing, impressions, clicks and queries weekly. Indexing is not guaranteed.
+
+## Authority building
+- Use the outreach targets and email template in `SEO-BACKLINK-OUTREACH.md`.
+- Seek relevant editorial references from Greater Noida community, property education, local business and urban-planning publishers.
+- Do not buy links, mass-submit to generic directories or claim backlinks until the live page is verified.
+- Track referring domains and target URLs monthly.
 
 ## First four weeks
 - Week 1: publish homepage and project-status explainer; verify every source link and render.
