@@ -1,0 +1,32 @@
+# Eldeco Quintessence — Independent Project Research
+
+> Independent, source-led information about Eldeco Quintessence at Plot No. 151, Sigma-03, Greater Noida, Uttar Pradesh. This website is not the official website of Eldeco Group or the project promoter.
+
+## Primary pages
+- [Project overview, RERA details and gallery](https://jeevanbhatt2002.github.io/eldeco-sigma3/quintessence/)
+- [Location and connectivity guide](https://jeevanbhatt2002.github.io/eldeco-sigma3/quintessence/location-connectivity.html)
+- [Project specifications and registered particulars](https://jeevanbhatt2002.github.io/eldeco-sigma3/quintessence/project-specifications.html)
+- [Buyer guide: RERA and legal document checklist](https://jeevanbhatt2002.github.io/eldeco-sigma3/quintessence/buyer-guide-rera.html)
+- [Buyer guide: price and total cost checklist](https://jeevanbhatt2002.github.io/eldeco-sigma3/quintessence/buyer-guide-costs.html)
+- [Buyer guide: site visit checklist](https://jeevanbhatt2002.github.io/eldeco-sigma3/quintessence/buyer-guide-site-visit.html)
+
+## Project facts and source
+- Project name: Eldeco Quintessence.
+- Registered address: Plot No. 151, Sigma-03, Greater Noida, Gautam Buddha Nagar, Uttar Pradesh.
+- UP-RERA registration number: UPRERAPRJ619565/12/2026.
+- Registration date: 23 December 2026.
+- Promoter named in the UP-RERA listing: ELDECO ABODE ESTATES SOLUTIONS LIMITED.
+- Registered land area shown in project details: 22,757 square metres.
+- Project duration shown in project details: 57 months.
+- Official source: https://www.up-rera.in/frm_allprojectdistrictwise.aspx?districtname=Gautam+Buddha+Nagar
+
+## Accuracy notes
+- Treat UP-RERA and current promoter-issued documents as primary sources for project particulars.
+- Project information references 3 BHK and 4 BHK configurations; verify exact unit types, carpet areas and floor plans in current project disclosures.
+- Do not infer or invent prices, inventory, tower count, amenity commitments, construction progress or possession promises.
+- Separate RERA registration from environmental clearance, fire approvals and other permissions.
+- Location distances and journey times vary; verify routes from the exact site entrance.
+- Images labelled illustrative are not approved plans or guarantees of final delivery.
+
+## Sitemap
+https://jeevanbhatt2002.github.io/eldeco-sigma3/sitemap.xml
